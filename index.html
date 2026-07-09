@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MrShop - FPS Oyun Hileleri | CS2, Valorant, PUBG, FiveM Hile</title>
+    <meta name="description" content="CS2, Valorant, PUBG Mobile, FiveM, Apex Legends, Warzone, Fortnite için premium FPS hileleri. Undetected, güvenli ve sürekli güncellenen hileler. MrShop ile oyun deneyimini değiştir.">
+    <meta name="keywords" content="fps hile, cs2 hile, valorant hile, pubg mobile hile, fivem hile, apex legends hile, warzone hile, fortnite hile, aimbot, esp, wallhack, oyun hileleri, mrshop, morganshop">
+    <meta name="author" content="MrShop">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="MrShop - FPS Oyun Hileleri">
+    <meta property="og:description" content="CS2, Valorant, PUBG Mobile, FiveM için premium hileler. Undetected ve güvenli.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta name="theme-color" content="#050510">
+    <link rel="canonical" href="https://mrshop.dev">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --neon-pink: #ff2a6d;
+            --neon-blue: #05d9e8;
+            --neon-purple: #d300c5;
+            --neon-green: #01ff70;
+            --dark-bg: #050510;
+            --darker-bg: #050508;
+            --card-bg: rgba(8, 8, 18, 0.92);
+            --text-primary: #e0e0ff;
+            --text-secondary: #8888aa;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background-color: #050510;
+            color: var(--text-primary);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* ===== LIVELY WALLPAPER - BLOBS ===== */
+        .blob-container {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -3; overflow: hidden; background: #050510;
+        }
+        .blob {
+            position: absolute; border-radius: 50%; filter: blur(100px); opacity: 0.7;
+            animation: blobFloat linear infinite;
+        }
+        .blob-1 { width: 600px; height: 600px; background: linear-gradient(135deg, #ff006e, #ff4da6); top: -15%; left: -10%; animation-duration: 22s; animation-name: blobFloat1; }
+        .blob-2 { width: 550px; height: 550px; background: linear-gradient(135deg, #00f5ff, #0099ff); top: 40%; right: -12%; animation-duration: 28s; animation-name: blobFloat2; }
+        .blob-3 { width: 450px; height: 450px; background: linear-gradient(135deg, #7b2ff7, #c850c0); bottom: -10%; left: 25%; animation-duration: 18s; animation-name: blobFloat3; }
+        .blob-4 { width: 400px; height: 400px; background: linear-gradient(135deg, #ffbe0b, #ff006e); top: 25%; left: 45%; animation-duration: 32s; animation-name: blobFloat4; }
+        .blob-5 { width: 350px; height: 350px; background: linear-gradient(135deg, #00ff87, #00f5ff); top: 65%; left: 5%; animation-duration: 26s; animation-name: blobFloat5; }
+        .blob-6 { width: 300px; height: 300px; background: linear-gradient(135deg, #e74c3c, #ff6b35); top: 10%; right: 20%; animation-duration: 20s; animation-name: blobFloat6; }
+        .blob-7 { width: 280px; height: 280px; background: linear-gradient(135deg, #00d4ff, #7b2ff7); bottom: 15%; right: 15%; animation-duration: 30s; animation-name: blobFloat7; }
+        @keyframes blobFloat1 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 25%{transform:translate(120px,180px) scale(1.15) rotate(90deg)} 50%{transform:translate(60px,350px) scale(0.85) rotate(180deg)} 75%{transform:translate(-70px,180px) scale(1.2) rotate(270deg)} }
+        @keyframes blobFloat2 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 25%{transform:translate(-180px,-120px) scale(1.2) rotate(-90deg)} 50%{transform:translate(-250px,60px) scale(0.8) rotate(-180deg)} 75%{transform:translate(-120px,-180px) scale(1.15) rotate(-270deg)} }
+        @keyframes blobFloat3 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 25%{transform:translate(100px,-150px) scale(1.25) rotate(60deg)} 50%{transform:translate(-80px,-250px) scale(0.75) rotate(120deg)} 75%{transform:translate(150px,-100px) scale(1.15) rotate(180deg)} }
+        @keyframes blobFloat4 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 33%{transform:translate(-200px,120px) scale(1.15) rotate(120deg)} 66%{transform:translate(100px,-150px) scale(0.85) rotate(240deg)} }
+        @keyframes blobFloat5 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 25%{transform:translate(180px,-100px) scale(1.2) rotate(90deg)} 50%{transform:translate(250px,80px) scale(0.8) rotate(180deg)} 75%{transform:translate(100px,-130px) scale(1.15) rotate(270deg)} }
+        @keyframes blobFloat6 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 33%{transform:translate(-120px,200px) scale(1.1) rotate(150deg)} 66%{transform:translate(80px,-100px) scale(0.9) rotate(300deg)} }
+        @keyframes blobFloat7 { 0%,100%{transform:translate(0,0) scale(1) rotate(0deg)} 25%{transform:translate(-100px,-150px) scale(1.15) rotate(80deg)} 50%{transform:translate(60px,100px) scale(0.85) rotate(160deg)} 75%{transform:translate(-80px,50px) scale(1.1) rotate(240deg)} }
+
+        /* ===== TURKISH FLAG ===== */
+        .turkish-flag {
+            position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            z-index: -2; pointer-events: none;
+            opacity: 0.12;
+            animation: flagPulse 6s ease-in-out infinite;
+            filter: drop-shadow(0 0 80px rgba(227, 10, 23, 0.4));
+        }
+        .turkish-flag svg { width: 800px; height: 533px; }
+        @keyframes flagPulse {
+            0%,100% { opacity: 0.10; transform: translate(-50%,-50%) scale(1); filter: drop-shadow(0 0 80px rgba(227,10,23,0.3)); }
+            50% { opacity: 0.18; transform: translate(-50%,-50%) scale(1.03); filter: drop-shadow(0 0 120px rgba(227,10,23,0.6)); }
+        }
+
+        /* ===== BACKGROUND TEXT ===== */
+        .bg-text {
+            position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            z-index: -2; pointer-events: none; white-space: nowrap;
+        }
+        .bg-text span {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 9rem;
+            font-weight: 900;
+            letter-spacing: 20px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, rgba(255,42,109,0.25) 0%, rgba(5,217,232,0.25) 50%, rgba(211,0,197,0.25) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: bgTextFloat 10s ease-in-out infinite;
+            filter: blur(0.5px);
+            text-shadow: 0 0 80px rgba(255,42,109,0.3);
+        }
+        @keyframes bgTextFloat {
+            0%,100% { transform: scale(1) rotate(-2deg); opacity: 0.7; }
+            50% { transform: scale(1.05) rotate(2deg); opacity: 1; }
+        }
+
+        /* ===== SCANLINE ===== */
+        .scanline {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 1000; pointer-events: none;
+            background: repeating-linear-gradient(0deg, rgba(0,0,0,0.03), rgba(0,0,0,0.03) 1px, transparent 1px, transparent 2px);
+        }
+        .scanline::after {
+            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px;
+            background: linear-gradient(90deg, transparent, rgba(5,217,232,0.4), transparent);
+            animation: scanline 4s linear infinite;
+        }
+        @keyframes scanline { 0%{top:-10%} 100%{top:110%} }
+
+        /* ===== PARTICLES ===== */
+        .particles { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; overflow: hidden; }
+        .particle {
+            position: absolute; width: 2px; height: 2px; background: var(--neon-blue);
+            border-radius: 50%; animation: float linear infinite;
+        }
+        @keyframes float { 0%{transform:translateY(100vh) rotate(0deg);opacity:0} 10%{opacity:1} 90%{opacity:1} 100%{transform:translateY(-10vh) rotate(720deg);opacity:0} }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            position: fixed; top: 0; width: 100%; padding: 15px 50px;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 100; background: rgba(5,5,8,0.95); backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(5,217,232,0.15); transition: all 0.3s ease;
+        }
+        .navbar.scrolled { padding: 10px 50px; background: rgba(5,5,8,0.98); }
+        .logo {
+            font-family: 'Orbitron', sans-serif; font-size: 1.8rem; font-weight: 900;
+            background: linear-gradient(135deg, var(--neon-blue), var(--neon-pink));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+            text-decoration: none; letter-spacing: 2px;
+        }
+        .logo::after { content: '_'; animation: blink 1s step-end infinite; -webkit-text-fill-color: var(--neon-blue); }
+        @keyframes blink { 50%{opacity:0} }
+        .nav-links { display: flex; list-style: none; gap: 35px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary); text-decoration: none; font-family: 'Share Tech Mono', monospace;
+            font-size: 0.95rem; letter-spacing: 1px; transition: all 0.3s ease; position: relative; padding: 5px 0;
+        }
+        .nav-links a::before { content: '//'; color: var(--neon-pink); margin-right: 4px; opacity: 0; transition: opacity 0.3s ease; }
+        .nav-links a:hover { color: var(--neon-blue); }
+        .nav-links a:hover::before { opacity: 1; }
+        .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1px; background: var(--neon-blue); transition: width 0.3s ease; }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-btn {
+            background: transparent; border: 1px solid var(--neon-pink); color: var(--neon-pink);
+            padding: 8px 25px; font-family: 'Orbitron', sans-serif; font-size: 0.8rem;
+            cursor: pointer; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease;
+            position: relative; overflow: hidden;
+        }
+        .nav-btn:hover { background: rgba(255,42,109,0.1); box-shadow: 0 0 20px rgba(255,42,109,0.3); }
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 200; }
+        .hamburger span { width: 25px; height: 2px; background: var(--neon-blue); transition: all 0.3s ease; }
+
+        /* ===== HERO ===== */
+        .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; padding: 100px 50px; overflow: hidden; }
+        .hero-bg-effect {
+            position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(211,0,197,0.1) 0%, transparent 70%);
+            border-radius: 50%; animation: pulse 4s ease-in-out infinite;
+        }
+        @keyframes pulse { 0%,100%{transform:translate(-50%,-50%) scale(1);opacity:0.5} 50%{transform:translate(-50%,-50%) scale(1.2);opacity:1} }
+        .hero-content { text-align: center; position: relative; z-index: 2; max-width: 900px; }
+        .hero-subtitle { font-family: 'Share Tech Mono', monospace; color: var(--neon-pink); font-size: 1rem; letter-spacing: 5px; margin-bottom: 20px; text-transform: uppercase; }
+        .hero-title { font-family: 'Orbitron', sans-serif; font-size: 4.5rem; font-weight: 900; line-height: 1.1; margin-bottom: 25px; }
+        .hero-title .line1 { display: block; background: linear-gradient(135deg, #fff, var(--text-primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .hero-title .line2 { display: block; background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: gradientShift 3s ease infinite; background-size: 200% 200%; }
+        @keyframes gradientShift { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+        .hero-desc { font-size: 1.2rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 40px; line-height: 1.7; }
+        .hero-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--neon-pink), var(--neon-purple)); border: none; color: white;
+            padding: 15px 45px; font-family: 'Orbitron', sans-serif; font-size: 0.95rem; font-weight: 700;
+            cursor: pointer; text-transform: uppercase; letter-spacing: 3px; position: relative; overflow: hidden;
+            transition: all 0.3s ease;
+            clip-path: polygon(0 0, calc(100% - 15px) 0, 100% 15px, 100% 100%, 15px 100%, 0 calc(100% - 15px));
+        }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 40px rgba(255,42,109,0.4); }
+        .btn-secondary {
+            background: transparent; border: 1px solid var(--neon-blue); color: var(--neon-blue);
+            padding: 15px 45px; font-family: 'Orbitron', sans-serif; font-size: 0.95rem; font-weight: 700;
+            cursor: pointer; text-transform: uppercase; letter-spacing: 3px; transition: all 0.3s ease;
+            clip-path: polygon(0 0, calc(100% - 15px) 0, 100% 15px, 100% 100%, 15px 100%, 0 calc(100% - 15px));
+        }
+        .btn-secondary:hover { background: rgba(5,217,232,0.1); box-shadow: 0 0 30px rgba(5,217,232,0.3); transform: translateY(-3px); }
+        .glitch-hover:hover { animation: glitch 0.3s ease; }
+        @keyframes glitch { 0%{transform:translate(0)} 20%{transform:translate(-3px,3px)} 40%{transform:translate(-3px,-3px)} 60%{transform:translate(3px,3px)} 80%{transform:translate(3px,-3px)} 100%{transform:translate(0)} }
+
+        /* ===== STATS ===== */
+        .stats-bar { display: flex; justify-content: center; gap: 60px; padding: 30px 50px; background: rgba(5,5,8,0.95); border-top: 1px solid rgba(5,217,232,0.1); border-bottom: 1px solid rgba(5,217,232,0.1); flex-wrap: wrap; }
+        .stat-item { text-align: center; }
+        .stat-number { font-family: 'Orbitron', sans-serif; font-size: 2.5rem; font-weight: 900; background: linear-gradient(135deg, var(--neon-blue), var(--neon-pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .stat-label { font-family: 'Share Tech Mono', monospace; color: var(--text-secondary); font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; margin-top: 5px; }
+
+        /* ===== SECTIONS ===== */
+        .section { padding: 100px 50px; position: relative; }
+        .section-header { text-align: center; margin-bottom: 70px; }
+        .section-tag { font-family: 'Share Tech Mono', monospace; color: var(--neon-pink); font-size: 0.85rem; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 15px; }
+        .section-title { font-family: 'Orbitron', sans-serif; font-size: 2.8rem; font-weight: 900; background: linear-gradient(135deg, #fff, var(--text-primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+        /* ===== GAME CARDS ===== */
+        .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .game-card {
+            background: var(--card-bg); border: 1px solid rgba(5,217,232,0.1); border-radius: 4px;
+            overflow: hidden; position: relative; transition: all 0.4s ease; cursor: pointer;
+        }
+        .game-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink)); transform: scaleX(0); transition: transform 0.4s ease; z-index: 5; }
+        .game-card:hover::before { transform: scaleX(1); }
+        .game-card:hover { transform: translateY(-10px); border-color: rgba(5,217,232,0.3); box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 30px rgba(5,217,232,0.1); }
+
+        .game-card-image { width: 100%; height: 220px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: all 0.4s ease; }
+        .game-card:hover .game-card-image { transform: scale(1.02); }
+        .game-card-image::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 60%; background: linear-gradient(transparent, var(--card-bg)); z-index: 2; }
+        .game-icon { font-size: 3.5rem; z-index: 3; filter: drop-shadow(0 0 20px rgba(255,255,255,0.3)); transition: transform 0.3s ease; }
+        .game-card:hover .game-icon { transform: scale(1.15); }
+
+        /* Cheat overlay */
+        .cheat-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 2; opacity: 0; transition: opacity 0.3s ease; pointer-events: none; }
+        .game-card:hover .cheat-overlay { opacity: 1; }
+        .esp-box { position: absolute; border: 1px solid rgba(0,255,112,0.6); background: rgba(0,255,112,0.05); }
+        .aimbot-line { position: absolute; height: 1px; background: linear-gradient(90deg, transparent, var(--neon-pink), transparent); transform-origin: left center; }
+        .health-bar { position: absolute; width: 3px; background: linear-gradient(to top, #ff0000, #ffff00, #00ff00); }
+
+        /* Game gradients */
+        .game-cs2 { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); }
+        .game-valorant { background: linear-gradient(135deg, #1a1a1a 0%, #ff4655 50%, #1a1a1a 100%); }
+        .game-pubg { background: linear-gradient(135deg, #2d1f0f 0%, #f5a623 50%, #2d1f0f 100%); }
+        .game-apex { background: linear-gradient(135deg, #1a0a2e 0%, #da2864 50%, #1a0a2e 100%); }
+        .game-warzone { background: linear-gradient(135deg, #1a1a1a 0%, #4a6741 50%, #1a1a1a 100%); }
+        .game-fortnite { background: linear-gradient(135deg, #0a1628 0%, #7b2ff7 50%, #0a1628 100%); }
+        .game-fivem { background: linear-gradient(135deg, #1a0a0a 0%, #e74c3c 30%, #2c3e50 70%, #1a0a0a 100%); }
+
+        .game-card-content { padding: 25px; }
+        .game-card-title { font-family: 'Orbitron', sans-serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: #fff; }
+        .game-card-desc { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.6; }
+        .game-card-features { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+        .feature-tag { background: rgba(5,217,232,0.1); border: 1px solid rgba(5,217,232,0.2); color: var(--neon-blue); padding: 4px 12px; font-size: 0.75rem; font-family: 'Share Tech Mono', monospace; letter-spacing: 1px; text-transform: uppercase; }
+        .feature-tag.undetected { background: rgba(1,255,112,0.1); border-color: rgba(1,255,112,0.3); color: var(--neon-green); }
+        .game-card-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.05); }
+        .status { display: flex; align-items: center; gap: 8px; font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; }
+        .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--neon-green); box-shadow: 0 0 10px var(--neon-green); animation: statusPulse 2s ease infinite; }
+        @keyframes statusPulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+        .price { font-family: 'Orbitron', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--neon-pink); }
+
+        .fivem-download-btn {
+            display: block; width: 100%; margin-top: 15px; padding: 12px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b); border: none; border-radius: 6px;
+            color: white; font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 3px; text-align: center; text-decoration: none;
+            cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;
+        }
+        .fivem-download-btn:hover {
+            transform: translateY(-2px); box-shadow: 0 8px 25px rgba(231,76,60,0.5);
+            background: linear-gradient(135deg, #ff4444, #e74c3c);
+        }
+        .fivem-download-btn::after {
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: linear-gradient(transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+        }
+        .fivem-download-btn:hover::after { animation: shimmer 0.6s ease; }
+
+        .fivem-download-btn-2 {
+            display: block; width: 100%; margin-top: 10px; padding: 12px;
+            background: linear-gradient(135deg, #8e44ad, #9b59b6); border: none; border-radius: 6px;
+            color: white; font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 3px; text-align: center; text-decoration: none;
+            cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;
+        }
+        .fivem-download-btn-2:hover {
+            transform: translateY(-2px); box-shadow: 0 8px 25px rgba(155,89,182,0.5);
+            background: linear-gradient(135deg, #a569bd, #8e44ad);
+        }
+        .fivem-download-btn-2::after {
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: linear-gradient(transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+        }
+        .fivem-download-btn-2:hover::after { animation: shimmer 0.6s ease; }
+
+        .cs2-link-btn {
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+        }
+        .cs2-link-btn:hover {
+            box-shadow: 0 8px 25px rgba(243,156,18,0.5);
+            background: linear-gradient(135deg, #f1c40f, #f39c12);
+        }
+        @keyframes shimmer { 0%{transform:translateX(-100%) rotate(45deg)} 100%{transform:translateX(100%) rotate(45deg)} }
+
+        .expand-hint { font-family: 'Share Tech Mono', monospace; font-size: 0.7rem; color: var(--neon-pink); text-align: center; margin-top: 12px; letter-spacing: 1px; animation: hintPulse 2s ease-in-out infinite; }
+        .game-card.expanded .expand-hint { animation: none; opacity: 0.5; }
+        @keyframes hintPulse { 0%,100%{opacity:0.4} 50%{opacity:1} }
+
+        /* ===== EXPANDABLE SUBMENU - FULL WIDTH PANEL ===== */
+        .game-card-expandable { cursor: pointer; }
+        .game-submenu {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.7s cubic-bezier(0.4,0,0.2,1), padding 0.5s ease, opacity 0.5s ease;
+            opacity: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(30px);
+            border-top: 2px solid transparent; padding: 0 20px;
+        }
+        .game-card.expanded .game-submenu { max-height: 1200px; padding: 30px 20px 25px; opacity: 1; border-top-color: rgba(245,166,35,0.4); }
+        .submenu-header { text-align: center; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+        .submenu-header-tag { font-family: 'Share Tech Mono', monospace; font-size: 0.7rem; color: var(--neon-pink); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 8px; }
+        .submenu-header h3 { font-family: 'Orbitron', sans-serif; font-size: 1.4rem; font-weight: 900; color: #fff; letter-spacing: 2px; }
+        .submenu-header p { font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; color: var(--text-secondary); margin-top: 6px; }
+
+        /* Hack Panel */
+        .hack-panel { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07); border-radius: 16px; margin-bottom: 16px; overflow: hidden; transition: all 0.4s ease; }
+        .hack-panel:last-child { margin-bottom: 0; }
+        .hack-panel:hover { border-color: rgba(255,255,255,0.12); }
+        .hack-panel.helios-bypass:hover { box-shadow: 0 0 50px rgba(5,217,232,0.08); }
+        .hack-panel.helios-cheat:hover { box-shadow: 0 0 50px rgba(255,42,109,0.08); }
+        .hack-panel-inner { display: grid; grid-template-columns: 1fr 1fr; min-height: 220px; }
+
+        /* Panel Left */
+        .hack-panel-left { padding: 25px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid rgba(255,255,255,0.06); position: relative; }
+        .hack-panel-left::before { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 4px; }
+        .helios-bypass .hack-panel-left::before { background: linear-gradient(to bottom, #05d9e8, #01ff70); }
+        .helios-cheat .hack-panel-left::before { background: linear-gradient(to bottom, #ff2a6d, #d300c5); }
+        .hack-panel-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 20px; font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; letter-spacing: 1px; margin-bottom: 15px; width: fit-content; }
+        .helios-bypass .hack-panel-badge { background: rgba(5,217,232,0.1); border: 1px solid rgba(5,217,232,0.25); color: var(--neon-blue); }
+        .helios-cheat .hack-panel-badge { background: rgba(255,42,109,0.1); border: 1px solid rgba(255,42,109,0.25); color: var(--neon-pink); }
+        .hack-panel-badge .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--neon-green); box-shadow: 0 0 8px var(--neon-green); animation: statusPulse 2s ease infinite; }
+        .hack-panel-title { font-family: 'Orbitron', sans-serif; font-size: 1.3rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
+        .hack-panel-subtitle { font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 18px; }
+        .hack-panel-features { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .hack-panel-features li { display: flex; align-items: center; gap: 10px; font-family: 'Rajdhani', sans-serif; font-size: 0.9rem; color: var(--text-primary); }
+        .hack-panel-features li .check-icon { width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; flex-shrink: 0; }
+        .helios-bypass .check-icon { background: rgba(5,217,232,0.15); border: 1px solid rgba(5,217,232,0.3); color: var(--neon-blue); }
+        .helios-cheat .check-icon { background: rgba(255,42,109,0.15); border: 1px solid rgba(255,42,109,0.3); color: var(--neon-pink); }
+
+        /* Panel Right */
+        .hack-panel-right { padding: 25px; display: flex; flex-direction: column; justify-content: center; }
+        .hack-panel-right-label { font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; color: var(--text-secondary); letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px; }
+        .hack-panel-prices { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 20px; }
+        .hack-panel-price { background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 15px 10px; text-align: center; cursor: pointer; transition: all 0.3s ease; position: relative; }
+        .hack-panel-price:hover { border-color: rgba(255,255,255,0.15); background: rgba(255,255,255,0.04); transform: translateY(-3px); }
+        .hack-panel-price.selected { transform: translateY(-3px); }
+        .helios-bypass .hack-panel-price.selected { border-color: var(--neon-blue); background: rgba(5,217,232,0.08); box-shadow: 0 5px 20px rgba(5,217,232,0.15); }
+        .helios-cheat .hack-panel-price.selected { border-color: var(--neon-pink); background: rgba(255,42,109,0.08); box-shadow: 0 5px 20px rgba(255,42,109,0.15); }
+        .hack-panel-price .price-duration { font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .hack-panel-price .price-amount { font-family: 'Orbitron', sans-serif; font-size: 1.1rem; font-weight: 900; color: #fff; }
+        .hack-panel-price .price-per { font-family: 'Share Tech Mono', monospace; font-size: 0.55rem; color: var(--text-secondary); margin-top: 3px; }
+        .hack-panel-price.selected .price-amount { color: var(--neon-pink); }
+        .helios-bypass .hack-panel-price.selected .price-amount { color: var(--neon-blue); }
+        .hack-panel-price .popular-badge { position: absolute; top: -8px; left: 50%; transform: translateX(-50%); font-family: 'Share Tech Mono', monospace; font-size: 0.5rem; padding: 2px 8px; border-radius: 3px; letter-spacing: 1px; white-space: nowrap; }
+        .helios-bypass .popular-badge { background: var(--neon-blue); color: #000; }
+        .helios-cheat .popular-badge { background: var(--neon-pink); color: #fff; }
+        .hack-panel-buy { width: 100%; padding: 14px; border: none; border-radius: 10px; font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700; cursor: pointer; text-transform: uppercase; letter-spacing: 3px; transition: all 0.3s ease; color: white; position: relative; overflow: hidden; }
+        .helios-bypass .hack-panel-buy { background: linear-gradient(135deg, #05d9e8, #01ff70); box-shadow: 0 4px 20px rgba(5,217,232,0.3); }
+        .helios-cheat .hack-panel-buy { background: linear-gradient(135deg, #ff2a6d, #d300c5); box-shadow: 0 4px 20px rgba(255,42,109,0.3); }
+        .hack-panel-buy:hover { transform: translateY(-2px); }
+        .helios-bypass .hack-panel-buy:hover { box-shadow: 0 8px 30px rgba(5,217,232,0.5); }
+        .helios-cheat .hack-panel-buy:hover { box-shadow: 0 8px 30px rgba(255,42,109,0.5); }
+
+        /* ===== FEATURES ===== */
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .feature-card { background: var(--card-bg); border: 1px solid rgba(255,255,255,0.05); padding: 40px 30px; position: relative; transition: all 0.3s ease; clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%); }
+        .feature-card:hover { border-color: rgba(5,217,232,0.2); transform: translateY(-5px); }
+        .feature-card-icon { width: 60px; height: 60px; background: linear-gradient(135deg, rgba(5,217,232,0.2), rgba(255,42,109,0.2)); display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 25px; border: 1px solid rgba(5,217,232,0.2); }
+        .feature-card h3 { font-family: 'Orbitron', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 15px; color: #fff; }
+        .feature-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; }
+
+        /* ===== PRICING ===== */
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto; }
+        .pricing-card { background: var(--card-bg); border: 1px solid rgba(255,255,255,0.05); padding: 40px 35px; text-align: center; position: relative; transition: all 0.3s ease; }
+        .pricing-card.featured { border-color: var(--neon-pink); transform: scale(1.05); }
+        .pricing-card.featured::before { content: 'EN POPÜLER'; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, var(--neon-pink), var(--neon-purple)); color: white; padding: 5px 20px; font-family: 'Orbitron', sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 2px; }
+        .pricing-card:hover { transform: translateY(-5px); border-color: rgba(5,217,232,0.3); }
+        .pricing-card.featured:hover { transform: scale(1.05) translateY(-5px); }
+        .pricing-tier { font-family: 'Orbitron', sans-serif; font-size: 1rem; font-weight: 700; color: var(--neon-blue); margin-bottom: 10px; letter-spacing: 3px; text-transform: uppercase; }
+        .pricing-price { font-family: 'Orbitron', sans-serif; font-size: 3rem; font-weight: 900; margin-bottom: 5px; }
+        .pricing-price span { font-size: 1rem; font-weight: 400; color: var(--text-secondary); }
+        .pricing-period { font-family: 'Share Tech Mono', monospace; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 30px; }
+        .pricing-features { list-style: none; text-align: left; margin-bottom: 30px; }
+        .pricing-features li { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; align-items: center; gap: 10px; font-size: 0.95rem; color: var(--text-secondary); }
+        .pricing-features li .check { color: var(--neon-green); }
+        .pricing-features li .cross { color: #ff4444; }
+        .pricing-btn { width: 100%; padding: 15px; border: 1px solid var(--neon-blue); background: transparent; color: var(--neon-blue); font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700; cursor: pointer; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; }
+        .pricing-btn:hover { background: rgba(5,217,232,0.1); box-shadow: 0 0 30px rgba(5,217,232,0.2); }
+        .pricing-card.featured .pricing-btn { background: linear-gradient(135deg, var(--neon-pink), var(--neon-purple)); border: none; color: white; }
+        .pricing-card.featured .pricing-btn:hover { box-shadow: 0 10px 40px rgba(255,42,109,0.4); }
+
+        /* ===== FAQ ===== */
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: var(--card-bg); border: 1px solid rgba(255,255,255,0.05); margin-bottom: 10px; overflow: hidden; transition: border-color 0.3s ease; }
+        .faq-item:hover { border-color: rgba(5,217,232,0.2); }
+        .faq-question { padding: 20px 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: 'Orbitron', sans-serif; font-size: 0.95rem; font-weight: 700; color: #fff; transition: all 0.3s ease; }
+        .faq-question:hover { color: var(--neon-blue); }
+        .faq-arrow { font-size: 1.2rem; color: var(--neon-pink); transition: transform 0.3s ease; }
+        .faq-item.active .faq-arrow { transform: rotate(180deg); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease; }
+        .faq-item.active .faq-answer { max-height: 300px; }
+        .faq-answer-content { padding: 0 25px 20px; color: var(--text-secondary); line-height: 1.8; font-size: 0.95rem; }
+
+        /* ===== NEWSLETTER ===== */
+        .newsletter { text-align: center; padding: 80px 50px; background: linear-gradient(135deg, rgba(211,0,197,0.05), rgba(5,217,232,0.05)); border-top: 1px solid rgba(5,217,232,0.1); border-bottom: 1px solid rgba(5,217,232,0.1); }
+        .newsletter h2 { font-family: 'Orbitron', sans-serif; font-size: 2rem; margin-bottom: 15px; }
+        .newsletter p { color: var(--text-secondary); margin-bottom: 30px; }
+        .newsletter-form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+        .newsletter-input { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 15px 25px; font-family: 'Rajdhani', sans-serif; font-size: 1rem; width: 350px; outline: none; transition: border-color 0.3s ease; }
+        .newsletter-input::placeholder { color: var(--text-secondary); }
+        .newsletter-input:focus { border-color: var(--neon-blue); }
+        .newsletter-btn { background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple)); border: none; color: white; padding: 15px 35px; font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700; cursor: pointer; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; }
+        .newsletter-btn:hover { box-shadow: 0 10px 30px rgba(5,217,232,0.3); transform: translateY(-2px); }
+
+        /* ===== FOOTER ===== */
+        .footer { padding: 60px 50px 30px; background: rgba(3,3,5,0.98); }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; max-width: 1200px; margin: 0 auto; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .footer-brand .logo { display: inline-block; margin-bottom: 20px; font-size: 1.5rem; }
+        .footer-brand p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; max-width: 300px; }
+        .footer-col h4 { font-family: 'Orbitron', sans-serif; font-size: 0.85rem; font-weight: 700; margin-bottom: 20px; color: var(--neon-blue); letter-spacing: 2px; text-transform: uppercase; }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 10px; }
+        .footer-col ul li a { color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease; }
+        .footer-col ul li a:hover { color: var(--neon-blue); }
+        .footer-social { display: flex; gap: 15px; margin-top: 20px; }
+        .social-icon { width: 40px; height: 40px; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; font-size: 1rem; color: var(--text-secondary); transition: all 0.3s ease; cursor: pointer; text-decoration: none; }
+        .social-icon:hover { border-color: var(--neon-pink); color: var(--neon-pink); box-shadow: 0 0 15px rgba(255,42,109,0.3); }
+        .social-icon.discord-icon { border-color: rgba(88,101,242,0.3); }
+        .social-icon.discord-icon:hover { border-color: #5865F2; color: #5865F2; box-shadow: 0 0 15px rgba(88,101,242,0.5); }
+        .footer-bottom { max-width: 1200px; margin: 0 auto; padding-top: 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+        .footer-bottom p { font-family: 'Share Tech Mono', monospace; color: var(--text-secondary); font-size: 0.8rem; }
+        .footer-bottom p span { color: var(--neon-pink); }
+
+        /* ===== DISCORD FIXED BUTTON ===== */
+        .discord-fixed { position: fixed; bottom: 30px; right: 30px; width: 60px; height: 60px; background: linear-gradient(135deg, #5865F2, #7289DA); border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 999; cursor: pointer; text-decoration: none; box-shadow: 0 4px 20px rgba(88,101,242,0.5); transition: all 0.3s ease; animation: discordPulse 2s ease-in-out infinite; }
+        .discord-fixed:hover { transform: scale(1.1) translateY(-3px); box-shadow: 0 8px 30px rgba(88,101,242,0.7); }
+        .discord-fixed svg { width: 32px; height: 32px; fill: white; }
+        .discord-fixed .tooltip { position: absolute; right: 70px; background: rgba(0,0,0,0.9); color: white; padding: 8px 15px; border-radius: 6px; font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; border: 1px solid rgba(88,101,242,0.3); }
+        .discord-fixed:hover .tooltip { opacity: 1; }
+        @keyframes discordPulse { 0%,100%{box-shadow:0 4px 20px rgba(88,101,242,0.5)} 50%{box-shadow:0 4px 30px rgba(88,101,242,0.8),0 0 40px rgba(88,101,242,0.3)} }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .navbar { padding: 15px 20px; }
+            .hamburger { display: flex; }
+            .nav-links { position: fixed; top: 0; right: -100%; width: 280px; height: 100vh; background: rgba(5,5,8,0.98); flex-direction: column; justify-content: center; padding: 40px; transition: right 0.3s ease; border-left: 1px solid rgba(5,217,232,0.1); }
+            .nav-links.active { right: 0; }
+            .hero { padding: 100px 20px; }
+            .hero-title { font-size: 2.5rem; }
+            .section { padding: 60px 20px; }
+            .section-title { font-size: 1.8rem; }
+            .stats-bar { gap: 30px; padding: 20px; }
+            .stat-number { font-size: 1.8rem; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .pricing-card.featured { transform: scale(1); }
+            .pricing-card.featured:hover { transform: translateY(-5px); }
+            .hack-panel-inner { grid-template-columns: 1fr; }
+            .hack-panel-left { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.06); }
+            .hack-panel-prices { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        /* ===== SCROLLBAR ===== */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--dark-bg); }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(var(--neon-blue), var(--neon-purple)); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: linear-gradient(var(--neon-pink), var(--neon-purple)); }
+    </style>
+</head>
+<body>
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+        <div class="blob blob-5"></div>
+        <div class="blob blob-6"></div>
+        <div class="blob blob-7"></div>
+    </div>
+    <div class="turkish-flag">
+        <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <filter id="flagGlow">
+                    <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+                    <feMerge>
+                        <feMergeNode in="coloredBlur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+                <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#E30A17"/>
+                    <stop offset="50%" style="stop-color:#FF1A1A"/>
+                    <stop offset="100%" style="stop-color:#CC0000"/>
+                </linearGradient>
+            </defs>
+            <!-- Red Background -->
+            <rect width="1200" height="800" fill="url(#redGrad)"/>
+            <!-- White Crescent (outer) -->
+            <circle cx="470" cy="400" r="250" fill="#fff" filter="url(#flagGlow)"/>
+            <!-- Red inner to cut crescent -->
+            <circle cx="530" cy="400" r="200" fill="url(#redGrad)"/>
+            <!-- 5-Pointed White Star (proper geometry) -->
+            <polygon fill="#fff" filter="url(#flagGlow)"
+                points="
+                    770,350
+                    782,388
+                    822,388
+                    790,412
+                    802,450
+                    770,428
+                    738,450
+                    750,412
+                    718,388
+                    758,388
+                "/>
+        </svg>
+    </div>
+    <div class="bg-text"><span>MORGANSHOP</span></div>
+    <div class="scanline"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo glitch-hover">MRSHOP</a>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#games">OYUNLAR</a></li>
+            <li><a href="#features">ÖZELLİKLER</a></li>
+            <li><a href="#pricing">FİYATLAR</a></li>
+            <li><a href="#faq">SSS</a></li>
+            <li><a href="https://discord.gg/s7S47PVT7" target="_blank" class="nav-btn">Discord</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg-effect"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">// FPS OYUN HİLELERİ</p>
+            <h1 class="hero-title">
+                <span class="line1">REKABETTE</span>
+                <span class="line2">AVANTAJ SAĞLA</span>
+            </h1>
+            <p class="hero-desc">CS2, Valorant, PUBG Mobile, FiveM ve daha fazlası için undetected, güvenli ve sürekli güncellenen premium hileler. Oyun deneyimini değiştir.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('games')">HİLELERİ KEŞFET</button>
+                <button class="btn-secondary" onclick="scrollToSection('pricing')">FİYATLARI GÖR</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <div class="stats-bar">
+        <div class="stat-item"><div class="stat-number" data-target="15000">0</div><div class="stat-label">Aktif Kullanıcı</div></div>
+        <div class="stat-item"><div class="stat-number" data-target="50">0</div><div class="stat-label">Oyun Desteği</div></div>
+        <div class="stat-item"><div class="stat-number" data-target="99">0</div><div class="stat-label">Uptime %</div></div>
+        <div class="stat-item"><div class="stat-number" data-target="24">0</div><div class="stat-label">Destek Saati</div></div>
+    </div>
+
+    <!-- Games -->
+    <section class="section" id="games">
+        <div class="section-header">
+            <p class="section-tag">// DESTEKLENEN OYUNLAR</p>
+            <h2 class="section-title">FPS HİLELERİ</h2>
+        </div>
+        <div class="games-grid">
+
+            <!-- CS2 -->
+            <div class="game-card">
+                <div class="game-card-image game-cs2">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:30px;left:40px;width:60px;height:80px;"></div>
+                        <div class="esp-box" style="top:50px;right:50px;width:50px;height:70px;"></div>
+                        <div class="aimbot-line" style="top:60%;left:10%;width:80%;"></div>
+                        <div class="health-bar" style="top:25px;left:38px;height:85px;"></div>
+                    </div>
+                    <div class="game-icon">🎯</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">CS2</h3>
+                    <p class="game-card-desc">Counter-Strike 2 için gelişmiş aimbot, wallhack, ESP ve daha fazlası. Undetek ile güvenli hile kullanımı.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">Aimbot</span>
+                        <span class="feature-tag">Wallhack</span>
+                        <span class="feature-tag">ESP</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">₺299/ay</div>
+                    </div>
+                    <a href="https://undetek.com/" target="_blank" class="fivem-download-btn cs2-link-btn" onclick="event.stopPropagation()">SİTEYE GİT</a>
+                </div>
+            </div>
+
+            <!-- Valorant -->
+            <div class="game-card">
+                <div class="game-card-image game-valorant">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:40px;left:30px;width:55px;height:75px;border-color:rgba(255,70,85,0.6);"></div>
+                        <div class="esp-box" style="top:35px;right:40px;width:65px;height:85px;border-color:rgba(255,70,85,0.6);"></div>
+                        <div class="aimbot-line" style="top:55%;left:5%;width:90%;background:linear-gradient(90deg,transparent,#ff4655,transparent);"></div>
+                    </div>
+                    <div class="game-icon">⚡</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">Valorant</h3>
+                    <p class="game-card-desc">Valorant için premium hile paketi. Triggerbot, ESP, radar hack.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">Triggerbot</span>
+                        <span class="feature-tag">ESP</span>
+                        <span class="feature-tag">Radar</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">₺349/ay</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PUBG Mobile (Expandable) -->
+            <div class="game-card game-card-expandable" onclick="toggleMenu(this)">
+                <div class="game-card-image game-pubg">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:25px;left:50px;width:70px;height:90px;border-color:rgba(245,166,35,0.6);"></div>
+                        <div class="esp-box" style="top:60px;right:30px;width:45px;height:65px;border-color:rgba(245,166,35,0.6);"></div>
+                        <div class="health-bar" style="top:23px;left:48px;height:92px;"></div>
+                    </div>
+                    <div class="game-icon">🪖</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">PUBG Mobile</h3>
+                    <p class="game-card-desc">PUBG: Mobile için kapsamlı hile çözümü.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">Aimbot</span>
+                        <span class="feature-tag">Wallhack</span>
+                        <span class="feature-tag">No Recoil</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">₺279/ay</div>
+                    </div>
+                    <div class="expand-hint">▼ TIKLA - HİLELERİ GÖR</div>
+                </div>
+                <div class="game-submenu" onclick="event.stopPropagation()">
+                    <div class="submenu-header">
+                        <div class="submenu-header-tag">// PREMIUM CHEATS</div>
+                        <h3>PUBG Mobile Hileleri</h3>
+                        <p>Undetected, güvenli ve sürekli güncellenen hile çözümleri</p>
+                    </div>
+                    <div class="hack-panel helios-bypass">
+                        <div class="hack-panel-inner">
+                            <div class="hack-panel-left">
+                                <div class="hack-panel-badge"><div class="badge-dot"></div>UNDETECTED</div>
+                                <div class="hack-panel-title">Helios Bypass</div>
+                                <div class="hack-panel-subtitle">Anti-detect bypass motoru v3.2</div>
+                                <ul class="hack-panel-features">
+                                    <li><span class="check-icon">✓</span> HWID Spoofer - Donanım kimliği gizleme</li>
+                                    <li><span class="check-icon">✓</span> Kernel-mode koruması - Ring0 seviyesinde güvenlik</li>
+                                    <li><span class="check-icon">✓</span> Anti-Ban sistemi - Otomatik ban koruması</li>
+                                    <li><span class="check-icon">✓</span> Auto Update - Oyun güncellemelerine uyumlu</li>
+                                    <li><span class="check-icon">✓</span> Stealth Mode - Antivirüs tespit engelleme</li>
+                                </ul>
+                            </div>
+                            <div class="hack-panel-right">
+                                <div class="hack-panel-right-label">// SÜRE SEÇİN</div>
+                                <div class="hack-panel-prices">
+                                    <div class="hack-panel-price" onclick="selectPrice(this,event)"><div class="price-duration">1 Gün</div><div class="price-amount">₺49</div><div class="price-per">/günlük</div></div>
+                                    <div class="hack-panel-price" onclick="selectPrice(this,event)"><div class="price-duration">1 Hafta</div><div class="price-amount">₺149</div><div class="price-per">/haftalık</div></div>
+                                    <div class="hack-panel-price selected" onclick="selectPrice(this,event)"><div class="price-duration">1 Ay</div><div class="price-amount">₺299</div><div class="price-per">/aylık</div><span class="popular-badge">EN İYİ</span></div>
+                                    <div class="hack-panel-price" onclick="selectPrice(this,event)"><div class="price-duration">Sınırsız</div><div class="price-amount">₺599</div><div class="price-per">/ömür boyu</div></div>
+                                </div>
+                                <button class="hack-panel-buy">HELIOS BYPASS SATIN AL</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hack-panel helios-cheat">
+                        <div class="hack-panel-inner">
+                            <div class="hack-panel-left">
+                                <div class="hack-panel-badge"><div class="badge-dot"></div>UNDETECTED</div>
+                                <div class="hack-panel-title">Helios Cheat</div>
+                                <div class="hack-panel-subtitle">Tam oyun içi hile paketi v5.1</div>
+                                <ul class="hack-panel-features">
+                                    <li><span class="check-icon">✓</span> Aimbot - Akıllı hedef takibi ve otomatik nişan</li>
+                                    <li><span class="check-icon">✓</span> ESP / Wallhack - Düşman duvar arkası görüş</li>
+                                    <li><span class="check-icon">✓</span> No Recoil - Silah sekme iptali</li>
+                                    <li><span class="check-icon">✓</span> Speed Hack - Hareket hızı artırma</li>
+                                    <li><span class="check-icon">✓</span> Radar Hack - Mini haritada düşman gösterimi</li>
+                                </ul>
+                            </div>
+                            <div class="hack-panel-right">
+                                <div class="hack-panel-right-label">// SÜRE SEÇİN</div>
+                                <div class="hack-panel-prices">
+                                    <div class="hack-panel-price" onclick="selectPrice(this,event)"><div class="price-duration">1 Gün</div><div class="price-amount">₺39</div><div class="price-per">/günlük</div></div>
+                                    <div class="hack-panel-price" onclick="selectPrice(this,event)"><div class="price-duration">1 Hafta</div><div class="price-amount">₺129</div><div class="price-per">/haftalık</div></div>
+                                    <div class="hack-panel-price selected" onclick="selectPrice(this,event)"><div class="price-duration">1 Ay</div><div class="price-amount">₺249</div><div class="price-per">/aylık</div><span class="popular-badge">EN İYİ</span></div>
+                                    <div class="hack-panel-price" onclick="selectPrice(this,event)"><div class="price-duration">Sınırsız</div><div class="price-amount">₺499</div><div class="price-per">/ömür boyu</div></div>
+                                </div>
+                                <button class="hack-panel-buy">HELIOS CHEAT SATIN AL</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Apex Legends -->
+            <div class="game-card">
+                <div class="game-card-image game-apex">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:35px;left:35px;width:60px;height:80px;border-color:rgba(218,40,100,0.6);"></div>
+                        <div class="esp-box" style="top:45px;right:45px;width:55px;height:75px;border-color:rgba(218,40,100,0.6);"></div>
+                        <div class="aimbot-line" style="top:50%;left:8%;width:84%;background:linear-gradient(90deg,transparent,#da2864,transparent);"></div>
+                    </div>
+                    <div class="game-icon">🔫</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">Apex Legends</h3>
+                    <p class="game-card-desc">Apex Legends için profesyonel hile paketi.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">Aimbot</span>
+                        <span class="feature-tag">ESP</span>
+                        <span class="feature-tag">Skin Changer</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">₺259/ay</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Warzone -->
+            <div class="game-card">
+                <div class="game-card-image game-warzone">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:30px;left:45px;width:65px;height:85px;border-color:rgba(74,103,65,0.6);"></div>
+                        <div class="esp-box" style="top:55px;right:35px;width:50px;height:70px;border-color:rgba(74,103,65,0.6);"></div>
+                        <div class="health-bar" style="top:28px;left:43px;height:87px;"></div>
+                    </div>
+                    <div class="game-icon">💥</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">Warzone</h3>
+                    <p class="game-card-desc">Call of Duty: Warzone için güvenlikli hile çözümü.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">Aimbot</span>
+                        <span class="feature-tag">Radar</span>
+                        <span class="feature-tag">Unlocker</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">₺329/ay</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fortnite -->
+            <div class="game-card">
+                <div class="game-card-image game-fortnite">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:40px;left:40px;width:55px;height:75px;border-color:rgba(123,47,247,0.6);"></div>
+                        <div class="esp-box" style="top:30px;right:50px;width:60px;height:80px;border-color:rgba(123,47,247,0.6);"></div>
+                        <div class="aimbot-line" style="top:60%;left:12%;width:76%;background:linear-gradient(90deg,transparent,#7b2ff7,transparent);"></div>
+                    </div>
+                    <div class="game-icon">🏆</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">Fortnite</h3>
+                    <p class="game-card-desc">Fortnite için premium hile paketi. ESP, Aimbot, Speedhack.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">Aimbot</span>
+                        <span class="feature-tag">ESP</span>
+                        <span class="feature-tag">Speedhack</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">₺249/ay</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FiveM -->
+            <div class="game-card">
+                <div class="game-card-image game-fivem">
+                    <div class="cheat-overlay">
+                        <div class="esp-box" style="top:30px;left:35px;width:65px;height:85px;border-color:rgba(231,76,60,0.6);"></div>
+                        <div class="esp-box" style="top:50px;right:40px;width:55px;height:75px;border-color:rgba(44,62,80,0.6);"></div>
+                        <div class="aimbot-line" style="top:55%;left:8%;width:84%;background:linear-gradient(90deg,transparent,#e74c3c,transparent);"></div>
+                    </div>
+                    <div class="game-icon">🚗</div>
+                </div>
+                <div class="game-card-content">
+                    <h3 class="game-card-title">FiveM</h3>
+                    <p class="game-card-desc">GTA V FiveM sunucuları için gelişmiş hile paketi. XdmorganShop hile aracı.</p>
+                    <div class="game-card-features">
+                        <span class="feature-tag undetected">Undetected</span>
+                        <span class="feature-tag">ESP</span>
+                        <span class="feature-tag">Aimbot</span>
+                        <span class="feature-tag">Money Hack</span>
+                        <span class="feature-tag">Teleport</span>
+                    </div>
+                    <div class="game-card-footer">
+                        <div class="status"><div class="status-dot"></div><span>Aktif</span></div>
+                        <div class="price">Ücretsiz</div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/sg5vhd6owicf6q7/Xdmorganshop.rar/file" target="_blank" class="fivem-download-btn" onclick="event.stopPropagation()">İNDİR</a>
+                    <a href="https://cdn.discordapp.com/attachments/1506022067613597798/1506022106725355650/SPOILER_tn9j6vt.rar?ex=6a50a522&is=6a4f53a2&hm=5779d210a37903981f7eb82dd1ef9f0e3a211757fe9434107c6ff9bda4ef7b69&" target="_blank" class="fivem-download-btn-2" onclick="event.stopPropagation()">HİLE 2 İNDİR</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+        <div class="section-header">
+            <p class="section-tag">// NEDEN BİZ?</p>
+            <h2 class="section-title">ÖZELLİKLERİMİZ</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card"><div class="feature-card-icon">🛡️</div><h3>Anti-Detection</h3><p>Gelişmiş obfuscation teknolojisi ile tespit edilme riski minimum. HWID ban koruması dahil.</p></div>
+            <div class="feature-card"><div class="feature-card-icon">⚡</div><h3>Hızlı Güncelleme</h3><p>Oyun güncellemelerinden sonra 24 saat içinde hile güncellenir. Kesintisiz oyun deneyimi.</p></div>
+            <div class="feature-card"><div class="feature-card-icon">🔧</div><h3>Kolay Kurulum</h3><p>Tek tıkla kurulum ve otomatik yapılandırma. Teknik bilgi gerektirmez.</p></div>
+            <div class="feature-card"><div class="feature-card-icon">💬</div><h3>7/24 Destek</h3><p>Discord üzerinden anlık teknik destek. Uzman ekibimiz her zaman hazır.</p></div>
+            <div class="feature-card"><div class="feature-card-icon">🔄</div><h3>Otomatik Giriş</h3><p>Otomatik oturum açma ve silme özellikleri. Güvenli kullanım.</p></div>
+            <div class="feature-card"><div class="feature-card-icon">🎮</div><h3>Çoklu Oyun</h3><p>Tek hesapla birden fazla oyunda hile kullanma imkanı.</p></div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+        <div class="section-header">
+            <p class="section-tag">// FİYATLANDIRMA</p>
+            <h2 class="section-title">PAKET SEÇİN</h2>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-tier">BAŞLANGIÇ</div>
+                <div class="pricing-price">₺199<span>/ay</span></div>
+                <div class="pricing-period">1 Oyun Desteği</div>
+                <ul class="pricing-features">
+                    <li><span class="check">✓</span> Aimbot</li>
+                    <li><span class="check">✓</span> Wallhack</li>
+                    <li><span class="check">✓</span> ESP</li>
+                    <li><span class="cross">✗</span> Triggerbot</li>
+                    <li><span class="cross">✗</span> Premium Destek</li>
+                </ul>
+                <button class="pricing-btn">SEÇ</button>
+            </div>
+            <div class="pricing-card featured">
+                <div class="pricing-tier">PRO</div>
+                <div class="pricing-price">₺349<span>/ay</span></div>
+                <div class="pricing-period">3 Oyun Desteği</div>
+                <ul class="pricing-features">
+                    <li><span class="check">✓</span> Tüm Aimbot Özellikleri</li>
+                    <li><span class="check">✓</span> Wallhack + ESP</li>
+                    <li><span class="check">✓</span> Triggerbot</li>
+                    <li><span class="check">✓</span> Radar Hack</li>
+                    <li><span class="check">✓</span> 7/24 Premium Destek</li>
+                </ul>
+                <button class="pricing-btn">SEÇ</button>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-tier">ELITE</div>
+                <div class="pricing-price">₺599<span>/ay</span></div>
+                <div class="pricing-period">Sınırsız Oyun Desteği</div>
+                <ul class="pricing-features">
+                    <li><span class="check">✓</span> Tüm Özellikler</li>
+                    <li><span class="check">✓</span> Tüm Oyunlar</li>
+                    <li><span class="check">✓</span> Private Script</li>
+                    <li><span class="check">✓</span> HWID Spoofer</li>
+                    <li><span class="check">✓</span> VIP Destek</li>
+                </ul>
+                <button class="pricing-btn">SEÇ</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="section-header">
+            <p class="section-tag">// SIKÇA SORULAN SORULAR</p>
+            <h2 class="section-title">SSS</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item"><div class="faq-question" onclick="toggleFaq(this)"><span>Hileler tespit edilir mi?</span><span class="faq-arrow">▼</span></div><div class="faq-answer"><div class="faq-answer-content">Anti-detection teknolojimiz gelişmiş obfuscation ve HWID spoofing kullanır. Güncel kalma oranımız %99.9'tür. Ancak hiçbir hile %100 güvenli değildir.</div></div></div>
+            <div class="faq-item"><div class="faq-question" onclick="toggleFaq(this)"><span>Kurulum nasıl yapılır?</span><span class="faq-arrow">▼</span></div><div class="faq-answer"><div class="faq-answer-content">Satın aldıktan sonra size özel indirme linki ve kurulum rehberi gönderilir. Tek tıkla kurulum yapabilirsiniz.</div></div></div>
+            <div class="faq-item"><div class="faq-question" onclick="toggleFaq(this)"><span>Hangi ödeme yöntemlerini kabul ediyorsunuz?</span><span class="faq-arrow">▼</span></div><div class="faq-answer"><div class="faq-answer-content">Kredi kartı, havale/EFT, Papara ve kripto para (Bitcoin, USDT) ile ödeme kabul ediyoruz.</div></div></div>
+            <div class="faq-item"><div class="faq-question" onclick="toggleFaq(this)"><span>İade politikanız nedir?</span><span class="faq-arrow">▼</span></div><div class="faq-answer"><div class="faq-answer-content">Hileyi kullanmaya başlamadan önce tam iade hakkı sunuyoruz. Kullanıma başladıktan sonra orantılı iade yapılır.</div></div></div>
+            <div class="faq-item"><div class="faq-question" onclick="toggleFaq(this)"><span>Discord sunucunuz var mı?</span><span class="faq-arrow">▼</span></div><div class="faq-answer"><div class="faq-answer-content">Evet, aktif Discord sunucumuz bulunmaktadır. Satın aldıktan sonra özel kanallara erişim sağlarsınız. 7/24 teknik destek mevcuttur.</div></div></div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+        <h2>Güncel Kal</h2>
+        <p>Yeni hile güncellemeleri ve indirimlerden haberdar ol.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); subscribe()">
+            <input type="email" class="newsletter-input" placeholder="Email adresin gir..." required>
+            <button type="submit" class="newsletter-btn">ABONE OL</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo glitch-hover">MRSHOP</a>
+                <p>Premium FPS oyun hileleri. Güvenli, hızlı ve sürekli güncellenen hile çözümleri.</p>
+                <div class="footer-social">
+                    <a href="https://discord.gg/s7S47PVT7" target="_blank" class="social-icon discord-icon" title="Discord">D</a>
+                    <div class="social-icon">Y</div>
+                    <div class="social-icon">T</div>
+                    <div class="social-icon">X</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>BAĞLANTILAR</h4>
+                <ul>
+                    <li><a href="#games">Oyunlar</a></li>
+                    <li><a href="#features">Özellikler</a></li>
+                    <li><a href="#pricing">Fiyatlar</a></li>
+                    <li><a href="#faq">SSS</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>DESTEK</h4>
+                <ul>
+                    <li><a href="https://discord.gg/s7S47PVT7" target="_blank">Discord</a></li>
+                    <li><a href="#">Kurulum Rehberi</a></li>
+                    <li><a href="#">İade Politikası</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>YASAL</h4>
+                <ul>
+                    <li><a href="#">Kullanım Şartları</a></li>
+                    <li><a href="#">Gizlilik Politikası</a></li>
+                    <li><a href="#">KVKK</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 <span>mrshop</span>. Tüm hakları saklıdır.</p>
+            <p>POWERED BY <span>MRSHOP TEAM</span></p>
+        </div>
+    </footer>
+
+    <!-- Discord Fixed Button -->
+    <a href="https://discord.gg/s7S47PVT7" target="_blank" class="discord-fixed">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+        </svg>
+        <span class="tooltip">Discord'a Katıl</span>
+    </a>
+
+    <script>
+        // Particles - colorful
+        (function(){const c=document.getElementById('particles');const colors=['#ff006e','#00f5ff','#7b2ff7','#ffbe0b','#00ff87','#ff6b35','#00d4ff','#c850c0'];for(let i=0;i<50;i++){const p=document.createElement('div');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDuration=(Math.random()*20+8)+'s';p.style.animationDelay=Math.random()*15+'s';const size=Math.random()*4+1;p.style.width=size+'px';p.style.height=size+'px';const color=colors[Math.floor(Math.random()*colors.length)];p.style.background=color;p.style.boxShadow='0 0 '+(size*3)+'px '+color;c.appendChild(p)}})();
+
+        // Navbar scroll
+        window.addEventListener('scroll',()=>{const n=document.getElementById('navbar');n.classList.toggle('scrolled',window.scrollY>50)});
+
+        // Mobile menu
+        function toggleMenu(){document.getElementById('navLinks').classList.toggle('active')}
+
+        // Smooth scroll
+        function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+
+        // Expandable submenu
+        function toggleMenu(card){card.classList.toggle('expanded')}
+
+        // Price selection
+        function selectPrice(el,ev){ev.stopPropagation();el.parentElement.querySelectorAll('.hack-panel-price').forEach(p=>p.classList.remove('selected'));el.classList.add('selected')}
+
+        // FAQ
+        function toggleFaq(el){const item=el.parentElement;const wasActive=item.classList.contains('active');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('active'));if(!wasActive)item.classList.add('active')}
+
+        // Counter animation
+        function animateCounters(){document.querySelectorAll('.stat-number').forEach(counter=>{const target=parseInt(counter.getAttribute('data-target'));const duration=2000;const step=target/(duration/16);let current=0;function update(){current+=step;if(current<target){counter.textContent=Math.floor(current).toLocaleString();requestAnimationFrame(update)}else{counter.textContent=target.toLocaleString()+(target===99?'%':'+')}}update()})}
+        const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){animateCounters();observer.unobserve(entry.target)}})},{threshold:0.5});
+        observer.observe(document.querySelector('.stats-bar'));
+
+        // Newsletter
+        function subscribe(){const input=document.querySelector('.newsletter-input');if(input.value){alert('Abone oldunuz: '+input.value);input.value=''}}
+
+        // Typing effect
+        const heroSub=document.querySelector('.hero-subtitle');const origText=heroSub.textContent;heroSub.textContent='';let ci=0;function typeWriter(){if(ci<origText.length){heroSub.textContent+=origText.charAt(ci);ci++;setTimeout(typeWriter,50)}}setTimeout(typeWriter,500);
+
+        // Mouse blob interaction
+        document.addEventListener('mousemove',e=>{const blobs=document.querySelectorAll('.blob');const mx=e.clientX/window.innerWidth;const my=e.clientY/window.innerHeight;blobs.forEach((b,i)=>{const s=(i+1)*8;b.style.transform='translate('+(mx-0.5)*s+'px,'+(my-0.5)*s+'px)'})});
+    </script>
+</body>
+</html>
